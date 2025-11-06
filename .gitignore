@@ -1,0 +1,12 @@
+# 執行檔
+*.exe
+
+# VS Code 設定檔
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/c_cpp_properties.json
+
+# Windows 系統檔案
+Thumbs.db
+.DS_Store

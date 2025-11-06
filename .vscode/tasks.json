@@ -1,0 +1,22 @@
+// filepath: /c:/Users/auser/OneDrive/桌面/c++/.vscode/tasks.json
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-g",
+                "${workspaceFolder}\\tototo.cpp",
+                "-o",
+                "${workspaceFolder}\\tototo.exe"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}
